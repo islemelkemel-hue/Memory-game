@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>MEMORY GAME</h1>
+        <p class="subtitle">Testez votre mémoire !</p>
+
+        <div class="niveau">
+            <h3>Choisir un niveau :</h3>
+
+            <button>Facile</button>
+            <button>Moyen</button>
+            <button>Difficile</button>
+        </div>
+
+        <div class="statistiques">
+
+            <div class="stat">
+                <h3>Temps</h3>
+                <p id="temps">00:00</p>
+            </div>
+
+            <div class="stat">
+                <h3>Coups</h3>
+                <p id="coups">0</p>
+            </div>
+
+            <div class="stat">
+                <h3>Paires</h3>
+                <p id="paires">0</p>
+            </div>
+
+        </div>
+
+        <div id="jeu" class="jeu"></div>
+
+        <button id="nouvellePartie">
+        <button id="sonToggle">🔊 Son ON</button>
+        
+<div class="meilleurs-scores">
+
+    <h2>🏆 Meilleurs Scores</h2>
+
+    <div id="scores">
+        Aucun score enregistré pour le moment.
+    </div>
+
+</div>
+
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
